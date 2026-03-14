@@ -3,8 +3,8 @@ import https from 'https';
 
 const agent = new https.Agent({ family: 4 });
 
-const TELEGRAM_API = `https://still-hat-1e87.ductham784.workers.dev/bot${process.env.8581345348:AAH0HJxhs1hJonuQ3ZiQBYo5JLsCRVlKeiU}`;
-const CHAT_ID = process.env.-5011906253!; 
+const TELEGRAM_API = `https://api.telegram.org/bot8745623725:AAEMc0ZC3-Nc0wvi_3ecCw5kLVscTGGd0Ew/getUpdates`;
+const CHAT_ID = -5294760759; 
 
 export async function sendTelegramMessage(data: any): Promise<void> {
     try {
